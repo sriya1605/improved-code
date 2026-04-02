@@ -1,0 +1,603 @@
+{
+  "c4c2d6bd": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-08T14:05:47.699943Z",
+    "mcqs": [
+      {
+        "question": "What produces glucose and releases oxygen as a byproduct?",
+        "options": [
+          "organisms",
+          "light energy",
+          "energy",
+          "chemical energy"
+        ],
+        "answer": "organisms",
+        "answer_index": 0,
+        "explanation": "photosynthesis is the remarkable biological process through which plants, algae, and certain bacteria convert light energy into chemical"
+      },
+      {
+        "question": "Along with sunlight, carbon dioxide, and oxygen, what does photosynthesis produce?",
+        "options": [
+          "chemical energy",
+          "energy",
+          "water",
+          "light energy"
+        ],
+        "answer": "water",
+        "answer_index": 2,
+        "explanation": "water"
+      },
+      {
+        "question": "What does photosynthesis convert into chemical energy?",
+        "options": [
+          "solar energy",
+          "energy carriers",
+          "light energy",
+          "chemical energy"
+        ],
+        "answer": "solar energy",
+        "answer_index": 0,
+        "explanation": "light energy"
+      },
+      {
+        "question": "What forms the foundation of nearly all food chains on Earth?",
+        "options": [
+          "photosynthetic organisms",
+          "energy",
+          "chemical energy",
+          "light energy"
+        ],
+        "answer": "photosynthetic organisms",
+        "answer_index": 0,
+        "explanation": "Photosynthesis is the remarkable biological process through which plants, algae, and certain bacteria convert light energy into chemical energy. Using sunlight, carbon dioxide, and water, these organisms produce glucose and release oxygen as a byproduct"
+      },
+      {
+        "question": "Photosynthesis is a remarkable biological what?",
+        "options": [
+          "process",
+          "light energy",
+          "chemical energy",
+          "energy"
+        ],
+        "answer": "process",
+        "answer_index": 0,
+        "explanation": "Photosynthesis is the remarkable biological process through which plants, algae, and certain bacteria convert light energy into chemical energy. Using sunlight, carbon dioxide, and water, these organisms produce glucose and release oxygen as a byproduct"
+      }
+    ],
+    "title": "PhotosynthesisTest"
+  },
+  "b1a1d99b": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-08T14:21:05.089322Z",
+    "mcqs": [
+      {
+        "question": "What was curling into the still air from her tea?",
+        "options": [
+          "tea curling",
+          "liquid gold rectangles",
+          "steam",
+          "warmth seep"
+        ],
+        "answer": "steam",
+        "answer_index": 2,
+        "explanation": "steam"
+      },
+      {
+        "question": "What did she do with the steam from her tea?",
+        "options": [
+          "liquid gold rectangles",
+          "morning sun",
+          "warmth seep",
+          "curling"
+        ],
+        "answer": "curling",
+        "answer_index": 3,
+        "explanation": "curled"
+      },
+      {
+        "question": "What was there in the still air outside?",
+        "options": [
+          "tea curling",
+          "liquid gold rectangles",
+          "warmth seep",
+          "nothing"
+        ],
+        "answer": "nothing",
+        "answer_index": 3,
+        "explanation": "nothing"
+      },
+      {
+        "question": "Outside, the world was still quiet, holding what between the rush of dawn and the business of the day?",
+        "options": [
+          "tea curling",
+          "warmth seep",
+          "liquid gold rectangles",
+          "breath"
+        ],
+        "answer": "breath",
+        "answer_index": 3,
+        "explanation": "breath"
+      },
+      {
+        "question": "When was the beautiful storm that was to come?",
+        "options": [
+          "come",
+          "liquid gold rectangles",
+          "warmth seep",
+          "tea curling"
+        ],
+        "answer": "come",
+        "answer_index": 0,
+        "explanation": "the world was still quiet, holding its breath between the rush of dawn and the business of the day"
+      },
+      {
+        "question": "What did the morning sun paint on the wood of the kitchen table?",
+        "options": [
+          "warmth seep",
+          "morning sun",
+          "liquid gold rectangles",
+          "tea curling"
+        ],
+        "answer": "liquid gold rectangles",
+        "answer_index": 2,
+        "explanation": "morning, the world was still quiet, holding its breath between the rush of dawn and the business of the day"
+      },
+      {
+        "question": "What did she do with her mug with both hands?",
+        "options": [
+          "liquid gold rectangles",
+          "warmth seep",
+          "holding",
+          "tea curling"
+        ],
+        "answer": "holding",
+        "answer_index": 2,
+        "explanation": "held her mug with both hands, feeling the warmth seep into her palms"
+      },
+      {
+        "question": "The morning sun spilled across the kitchen table, painting the wood with long, liquid gold rectangles. What did she feel?",
+        "options": [
+          "warmth seep",
+          "tea curling",
+          "liquid gold rectangles",
+          "feeling"
+        ],
+        "answer": "feeling",
+        "answer_index": 3,
+        "explanation": "the warmth seep into her palms"
+      },
+      {
+        "question": "What was to come in the hours to follow?",
+        "options": [
+          "tea curling",
+          "liquid gold rectangles",
+          "warmth seep",
+          "beautiful storm"
+        ],
+        "answer": "beautiful storm",
+        "answer_index": 3,
+        "explanation": "beautiful storm was to come in the hours to follow"
+      },
+      {
+        "question": "What type of perfection was there in this moment?",
+        "options": [
+          "tea curling",
+          "warmth seep",
+          "fragile perfection",
+          "liquid gold rectangles"
+        ],
+        "answer": "fragile perfection",
+        "answer_index": 2,
+        "explanation": "Fragile Perfection"
+      },
+      {
+        "question": "How did she feel when she held her mug with both hands?",
+        "options": [
+          "tea curling",
+          "liquid gold rectangles",
+          "morning sun",
+          "warmth seep"
+        ],
+        "answer": "warmth seep",
+        "answer_index": 3,
+        "explanation": "she held her mug with both hands, feeling the warmth seep into her palms"
+      },
+      {
+        "question": "What did the steam from her tea curl into?",
+        "options": [
+          "tea curling",
+          "warmth seep",
+          "liquid gold rectangles",
+          "air"
+        ],
+        "answer": "air",
+        "answer_index": 3,
+        "explanation": "liquid gold rectangles"
+      },
+      {
+        "question": "Outside, the world was still what?",
+        "options": [
+          "tea curling",
+          "liquid gold rectangles",
+          "warmth seep",
+          "silent"
+        ],
+        "answer": "silent",
+        "answer_index": 3,
+        "explanation": "quiet"
+      },
+      {
+        "question": "In what room did the morning sun spill over the table?",
+        "options": [
+          "kitchen",
+          "warmth seep",
+          "tea curling",
+          "liquid gold rectangles"
+        ],
+        "answer": "kitchen",
+        "answer_index": 0,
+        "explanation": "kitchen table, painting the wood with long, liquid gold"
+      },
+      {
+        "question": "The morning sun spilled across the kitchen table with what part of her body?",
+        "options": [
+          "warmth seep",
+          "tea curling",
+          "hands",
+          "liquid gold rectangles"
+        ],
+        "answer": "hands",
+        "answer_index": 2,
+        "explanation": "her palms"
+      },
+      {
+        "question": "What was to come in the hours to follow?",
+        "options": [
+          "tea curling",
+          "storm",
+          "liquid gold rectangles",
+          "warmth seep"
+        ],
+        "answer": "storm",
+        "answer_index": 1,
+        "explanation": "storm"
+      },
+      {
+        "question": "What did she do with her mug with both hands?",
+        "options": [
+          "liquid gold rectangles",
+          "warmth seep",
+          "held",
+          "tea curling"
+        ],
+        "answer": "held",
+        "answer_index": 2,
+        "explanation": "she held her mug with both hands, feeling the warmth seep into her palms"
+      },
+      {
+        "question": "What was there nothing but in this moment?",
+        "options": [
+          "peace",
+          "liquid gold rectangles",
+          "warmth seep",
+          "tea curling"
+        ],
+        "answer": "peace",
+        "answer_index": 0,
+        "explanation": "the world was still quiet, holding its breath between the rush of dawn and the business of the day"
+      },
+      {
+        "question": "The morning sun spilled across the kitchen table, painting the wood with long, liquid gold rectangles.?",
+        "options": [
+          "tea curling",
+          "liquid gold rectangles",
+          "warmth seep",
+          "palms"
+        ],
+        "answer": "palms",
+        "answer_index": 3,
+        "explanation": "holding its breath between the rush of dawn and the business of the day"
+      },
+      {
+        "question": "What did she do that made her feel peaceful?",
+        "options": [
+          "liquid gold rectangles",
+          "warmth seep",
+          "tea curling",
+          "morning sun"
+        ],
+        "answer": "tea curling",
+        "answer_index": 2,
+        "explanation": "held her mug with both hands, feeling the warmth seep into her palms. Outside, the world was still quiet, holding its breath between the rush"
+      }
+    ],
+    "title": "reading-test"
+  },
+  "6e8a96f0": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-08T15:00:23.418976Z",
+    "mcqs": [
+      {
+        "question": "Which of the following organisms uses chlorophyll for photosynthesis?",
+        "options": [
+          "algae",
+          "Photosynthesis",
+          "chlorophyll",
+          "green plants"
+        ],
+        "answer": "algae",
+        "answer_index": 0,
+        "explanation": "green plants, algae, and some bacteria convert light energy into chemical energy. Using chlorophyll, they absorb sunlight and convert carbon dioxide and water into glucose and oxygen. This process occurs in chloroplasts, specialized organelles containing thylak"
+      },
+      {
+        "question": "Factors affecting photosynthesis include light intensity, carbon dioxide concentration, and what else?Options?",
+        "options": [
+          "water",
+          "dioxide",
+          "concentration",
+          "temperature"
+        ],
+        "answer": "temperature",
+        "answer_index": 3,
+        "explanation": "Temperature"
+      },
+      {
+        "question": "Photosynthesis is fundamental to life on Earth?",
+        "options": [
+          "food",
+          "carbon",
+          "organic",
+          "produces"
+        ],
+        "answer": "produces",
+        "answer_index": 3,
+        "explanation": "Oxygen"
+      },
+      {
+        "question": "Photosynthesis uses ATP and NADPH to fix carbon into what?Options?",
+        "options": [
+          "organic compounds",
+          "base",
+          "thylakoid membranes",
+          "reactions"
+        ],
+        "answer": "organic compounds",
+        "answer_index": 0,
+        "explanation": "Oxygen"
+      },
+      {
+        "question": "it produces oxygen and forms the base of most food chains?",
+        "options": [
+          "light",
+          "affecting",
+          "life",
+          "oxygen"
+        ],
+        "answer": "life",
+        "answer_index": 2,
+        "explanation": "Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. Using chlorophyll, they absorb sunlight and convert carbon dioxide and water into glucose and oxygen. This process occurs in chloroplasts, specialized organelles containing thylak"
+      }
+    ],
+    "title": "Quiz-1"
+  },
+  "04313234": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-08T16:59:37.305454Z",
+    "mcqs": [
+      {
+        "question": "Which of the following best describes organized?",
+        "options": [
+          "generate",
+          "organized",
+          "unit",
+          "consisting"
+        ],
+        "answer": "organized",
+        "answer_index": 1,
+        "explanation": "cell is the fundamental unit of life, consisting of a plasma membrane that encloses cytoplasm and various organelles"
+      },
+      {
+        "question": "Organelles in eukaryotic and prokaryote cells are of what kind?",
+        "options": [
+          "material",
+          "various",
+          "fundamental",
+          "organized"
+        ],
+        "answer": "various",
+        "answer_index": 1,
+        "explanation": "various"
+      },
+      {
+        "question": "Lysosomes contain digestive enzymes?",
+        "options": [
+          "waste materials",
+          "waste",
+          "synthesis",
+          "contain"
+        ],
+        "answer": "waste materials",
+        "answer_index": 0,
+        "explanation": "Lysosomes contain digestive enzymes"
+      },
+      {
+        "question": "The endoplasmic reticulum (ER) exists in two forms?",
+        "options": [
+          "rough",
+          "involved",
+          "smooth ER",
+          "ER"
+        ],
+        "answer": "rough",
+        "answer_index": 0,
+        "explanation": "The plasma membrane that encircles cytoplasm and various organelles. In eukaryotic cells, the nucleus contains genetic material (DNA) organized into chromosomes. Mitochondria are often called the \"powerhouses of the cell\" because they generate"
+      },
+      {
+        "question": "Mitochondria are often called the \"powerhouses of the cell\" because they generate?",
+        "options": [
+          "ATP",
+          "respiration",
+          "digestive enzymes",
+          "lipid metabolism"
+        ],
+        "answer": "lipid metabolism",
+        "answer_index": 3,
+        "explanation": "fatty acids"
+      }
+    ],
+    "title": "quit-cell"
+  },
+  "3120ec14": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-15T17:51:08.279040Z",
+    "mcqs": [
+      {
+        "question": "What led to the development of computers in the 1970s and 1980s?",
+        "options": [
+          "personal computers",
+          "computer science",
+          "first electronic generalpurpose computer",
+          "modern computer"
+        ],
+        "answer": "personal computers",
+        "answer_index": 0,
+        "explanation": "The invention of the microprocessor in 1971 by Intel led to the development of personal computers in the 1970s and 1980s."
+      },
+      {
+        "question": "The development of the modern computer spans how long?",
+        "options": [
+          "computer science",
+          "several centuries",
+          "modern computer",
+          "computer"
+        ],
+        "answer": "several centuries",
+        "answer_index": 1,
+        "explanation": "The development of the modern computer spans several centuries."
+      },
+      {
+        "question": "Alan Turing's work in the 1930s laid the foundation for computer science?",
+        "options": [
+          "computer science",
+          "theoretical work",
+          "computer",
+          "modern computer"
+        ],
+        "answer": "theoretical work",
+        "answer_index": 1,
+        "explanation": "Alan Turing's theoretical work in the 1930s laid the foundation for computer science."
+      },
+      {
+        "question": "What revolutionized computers from calculation tools into communication devices?",
+        "options": [
+          "computer science",
+          "modern computer",
+          "computer",
+          "World Wide Web"
+        ],
+        "answer": "World Wide Web",
+        "answer_index": 3,
+        "explanation": "The World Wide Web, invented by Tim Berners-Lee in 1989, transformed computers from calculation tools into communication devices."
+      },
+      {
+        "question": "Who was the inventor of the World Wide Web in 1989?",
+        "options": [
+          "computers",
+          "first electronic generalpurpose computer",
+          "computer science",
+          "modern computer"
+        ],
+        "answer": "computers",
+        "answer_index": 0,
+        "explanation": "The invention of the microprocessor in 1971 by Intel led to the development of personal computers in the 1970s and 1980s."
+      }
+    ],
+    "title": "Quiz-1"
+  },
+  "ddfcb78a": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-15T18:07:05.907796Z",
+    "mcqs": [
+      {
+        "question": "What was Intel's first product?",
+        "options": [
+          "computer science",
+          "first electronic generalpurpose computer",
+          "computers",
+          "modern computer"
+        ],
+        "answer": "computers",
+        "answer_index": 2,
+        "explanation": "The invention of the microprocessor in 1971 by Intel led to the development of personal computers in the 1970s and 1980s."
+      },
+      {
+        "question": "What transformed computers from calculation tools into communication devices?",
+        "options": [
+          "modern computer",
+          "computer science",
+          "World Wide Web",
+          "computer"
+        ],
+        "answer": "World Wide Web",
+        "answer_index": 2,
+        "explanation": "The World Wide Web, invented by Tim Berners-Lee in 1989, transformed computers from calculation tools into communication devices."
+      },
+      {
+        "question": "What was the name of the microprocessor that led to the development of computers in the 1970s and 1980s?",
+        "options": [
+          "personal computers",
+          "modern computer",
+          "computer science",
+          "first electronic generalpurpose computer"
+        ],
+        "answer": "personal computers",
+        "answer_index": 0,
+        "explanation": "The invention of the microprocessor in 1971 by Intel led to the development of personal computers in the 1970s and 1980s."
+      }
+    ],
+    "title": "Quiz"
+  },
+  "a65c88db": {
+    "teacher_name": "teacher",
+    "created_at": "2026-02-21T12:31:54.879802Z",
+    "mcqs": [
+      {
+        "question": "Who attacked Fort Sumter in South Carolina?",
+        "options": [
+          "war",
+          "Confederate territory",
+          "Confederate forces",
+          "American Civil War"
+        ],
+        "answer": "Confederate forces",
+        "answer_index": 2,
+        "explanation": "The war began when Confederate forces attacked Fort Sumter in South Carolina."
+      },
+      {
+        "question": "Where did the Confederate forces attack Fort Sumter?",
+        "options": [
+          "Southern states",
+          "war",
+          "Northern states",
+          "American Civil War"
+        ],
+        "answer": "Northern states",
+        "answer_index": 2,
+        "explanation": "The American Civil War was fought from 1861 to 1865 between the Northern states and the Southern states."
+      },
+      {
+        "question": "What was the start of the American Civil War?",
+        "options": [
+          "Confederate territory",
+          "American Civil War",
+          "war",
+          "states"
+        ],
+        "answer": "states",
+        "answer_index": 3,
+        "explanation": "The American Civil War was fought from 1861 to 1865 between the Northern states and the Southern states."
+      }
+    ],
+    "title": "quiz-test"
+  }
+}
